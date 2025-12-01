@@ -1,0 +1,15 @@
+Django
+djangorestframework
+django-environ
+gunicorn
+psycopg2-binary
+celery[redis]
+django-celery-beat
+channels
+channels-redis
+redis
+drf-yasg
+Pillow
+django-cors-headers
+requests
+djangorestframework-simplejwt
